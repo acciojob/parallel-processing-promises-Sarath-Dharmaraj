@@ -1,1 +1,33 @@
-/*  your css code here. If applicable */
+#loading {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #ddd;
+  border-top-color: #333;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+#error {
+  color: red;
+  margin-top: 12px;
+}
+
+#output {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
